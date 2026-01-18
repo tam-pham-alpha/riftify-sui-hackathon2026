@@ -1,0 +1,15 @@
+[package]
+name = "access_policies"
+version = "1.0.0"
+edition = "2024.beta"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "testnet-v1.37.3" }
+policy_core = { local = "../policy_core" }
+blog_post_nft = { local = "../blog_post_nft" }
+
+[addresses]
+access_policies = "0x0"
+
+[environments]
+devnet = "a5b3326b"

@@ -1,0 +1,6 @@
+# Deployment files - contain sensitive package addresses
+deployments.*.env
+deployments.*.env.backup.*
+
+# Build artifacts
+build/

@@ -1,0 +1,29 @@
+{
+  "name": "meranity-move-integration-tests",
+  "version": "1.0.0",
+  "description": "Integration tests for Meranity Move contracts on Sui",
+  "type": "module",
+  "scripts": {
+    "test": "tsx blog_post_nft.test.ts",
+    "test:watch": "tsx --watch blog_post_nft.test.ts",
+    "test:node": "node --import tsx --test blog_post_nft.test.ts",
+    "fund": "bash fund-accounts.sh"
+  },
+  "keywords": [
+    "sui",
+    "move",
+    "blockchain",
+    "nft",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mysten/sui": "^1.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

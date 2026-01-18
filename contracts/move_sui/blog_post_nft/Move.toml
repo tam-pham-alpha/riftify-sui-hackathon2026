@@ -1,0 +1,19 @@
+[package]
+name = "blog_post_nft"
+version = "1.0.0"
+edition = "2024.beta"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "testnet-v1.37.3" }
+
+# Reference the published user_profile package on testnet
+user_profile = { local = "../user_profile", addr-subst = { "user_profile" = "0x38496f690f73dfd5b71b204394b713408b84d9d5539daac48c840cb78fcdea9e" } }
+
+# Reference the published policy_core package on testnet
+policy_core = { local = "../policy_core", addr-subst = { "policy_core" = "0xbb672ac4eb456452fd790f77c3d19f36392b4536ada1ed03171a6f439d809df2" } }
+
+[addresses]
+blog_post_nft = "0x0"
+
+[environments]
+devnet = "a5b3326b"

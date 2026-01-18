@@ -1,0 +1,13 @@
+[package]
+name = "policy_core"
+edition = "2024.beta"
+published-at = "0xbb672ac4eb456452fd790f77c3d19f36392b4536ada1ed03171a6f439d809df2"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "testnet-v1.37.3" }
+
+[addresses]
+policy_core = "0xbb672ac4eb456452fd790f77c3d19f36392b4536ada1ed03171a6f439d809df2"
+
+[environments]
+devnet = "a5b3326b"

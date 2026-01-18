@@ -1,0 +1,42 @@
+{
+  "name": "sui-dapp-starter",
+  "version": "0.8.0",
+  "description": "Full-Stack Sui Starter on Steroids",
+  "scripts": {
+    "dev": "pnpm web:dev",
+    "start": "pnpm dev",
+    "test": "pnpm backend:test",
+    "build": "pnpm backend:build && pnpm web:build",
+    "lint": "pnpm web:lint",
+    "format": "pnpm web:format",
+    "pume:build": "pnpm --filter web build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "sui",
+    "sui-dapp",
+    "sui-dapp-starter",
+    "sui-blockchain",
+    "sui-boilerplate",
+    "blockchain",
+    "boilerplate",
+    "starter",
+    "starter-template"
+  ],
+  "license": "MIT",
+  "workspaces": [
+    "backend",
+    "web",
+    "meranity-next",
+    "!**/test/**"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kkomelin/sui-dapp-starter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kkomelin/sui-dapp-starter/issues"
+  }
+}

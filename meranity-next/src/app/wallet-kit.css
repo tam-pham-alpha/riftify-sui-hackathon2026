@@ -1,0 +1,52 @@
+/* Wallet Connect Button Responsive Styling */
+.wallet-connect-wrapper button {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+  font-size: 0.875rem;
+}
+
+.wallet-connect-wrapper .wkit-connected-button__balance {
+  display: none;
+}
+
+.wallet-connect-wrapper .wkit-address-select__content {
+  flex-direction: row;
+}
+.wallet-connect-wrapper .wkit-address-select__content::before {
+  content: "0x-";
+  display: inline-block;
+  font-style: normal;
+  font-weight: 400;
+  font-family: var(--wkit-font-family-mono);
+  font-size: var(--wkit-font-size-medium);
+  line-height: var(--wkit-line-height-medium);
+}
+.wallet-connect-wrapper .wkit-address-select__address {
+  display: inline-block;
+  max-width: 4ch; /* Show only 4 characters width */
+  overflow: hidden;
+  direction: rtl; /* Right-to-left to show end */
+  text-overflow: clip;
+}
+
+@media (min-width: 768px) {
+  .wallet-connect-wrapper button {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 1rem;
+  }
+}
+
+/* Highlighted Write Button */
+.write-button-highlight {
+  background: linear-gradient(to right, rgb(37, 99, 235), rgb(147, 51, 234));
+  color: white;
+}
+
+.write-button-highlight:hover {
+  background: linear-gradient(to right, rgb(29, 78, 216), rgb(126, 34, 206));
+}
